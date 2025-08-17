@@ -1,0 +1,25 @@
+#Node modules Dependecies
+node_modules/
+
+# TypeScript cache and build artifacts
+*.tsbuildinfo
+
+# Build output (if you use dist for compiled files)
+dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.swp
+package-lock.json
